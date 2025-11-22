@@ -1,0 +1,122 @@
+[
+  {
+    "name": "painel",
+    "description": "Envia o painel de cria\u00e7\u00e3o de tickets"
+  },
+  {
+    "name": "set_painel_titulo",
+    "description": "Define o t\u00edtulo do painel",
+    "options": [
+      {
+        "name": "titulo",
+        "type": 3,
+        "description": "Texto do t\u00edtulo",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "set_painel_descricao",
+    "description": "Define a descri\u00e7\u00e3o do painel",
+    "options": [
+      {
+        "name": "descricao",
+        "type": 3,
+        "description": "Texto da descri\u00e7\u00e3o",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "set_painel_cor",
+    "description": "Define a cor do painel (HEX)",
+    "options": [
+      {
+        "name": "cor",
+        "type": 3,
+        "description": "Ex: #ff9900",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "set_categoria_tickets",
+    "description": "Define a categoria onde os tickets ser\u00e3o criados",
+    "options": [
+      {
+        "name": "categoria",
+        "type": 7,
+        "description": "Categoria onde criar tickets",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "set_canal_logs",
+    "description": "Define o canal de logs",
+    "options": [
+      {
+        "name": "canal",
+        "type": 7,
+        "description": "Canal de logs",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "set_staff_role",
+    "description": "Define o cargo que ter\u00e1 acesso aos tickets",
+    "options": [
+      {
+        "name": "cargo",
+        "type": 8,
+        "description": "Cargo de staff",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "add_departamento",
+    "description": "Adiciona um departamento ao painel",
+    "options": [
+      {
+        "name": "nome",
+        "type": 3,
+        "description": "Nome do departamento",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "remove_departamento",
+    "description": "Remove um departamento do painel",
+    "options": [
+      {
+        "name": "nome",
+        "type": 3,
+        "description": "Nome do departamento",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "list_departamentos",
+    "description": "Lista os departamentos configurados"
+  },
+  {
+    "name": "update_painel",
+    "description": "Envia/atualiza o painel de tickets no canal (admin)",
+    "options": [
+      {
+        "name": "canal",
+        "type": 7,
+        "description": "Canal onde enviar o painel",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "close",
+    "description": "Fecha o ticket atual (staff/admin)"
+  }
+]
